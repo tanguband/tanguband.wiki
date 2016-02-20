@@ -1,3 +1,8 @@
+windowsのバイナリはこちらからダウンロードできます。
+
+ローグライク実験室
+https://dl.dropboxusercontent.com/u/26625628/index.html#tanguband
+
 ### 短愚蛮怒は変愚蛮怒のバリアントです。
 
 コンセプトは　”サクサク”　”スピーディー”　”楽しい”　です。
