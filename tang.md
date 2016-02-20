@@ -1,7 +1,16 @@
-windowsのバイナリはこちらからダウンロードできます。
+
+***
+### ダウンロード
+
+windowsのバイナリはこちらからどうぞ。
 
 ローグライク実験室
-https://dl.dropboxusercontent.com/u/26625628/index.html#tanguband
+* https://dl.dropboxusercontent.com/u/26625628/index.html#tanguband
+
+UNIX,Macの方はこちらからダウンロードしてコンパイルが必要になります。
+* https://github.com/tanguband/tang
+
+***
 
 ### 短愚蛮怒は変愚蛮怒のバリアントです。
 
